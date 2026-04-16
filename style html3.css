@@ -1,0 +1,138 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: line-height 1.5;
+
+}
+
+/* Fondo general */
+body {
+    background-color: #F5F5F5;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    display: flow-root;
+    min-height: 100vh;
+    border: #cecbcb solid 20px;
+}
+
+/* Contenedor principal */
+#contenedor {
+    #contenedor #contenedor {
+        width: 90%;
+        max-width: 1200px;
+        margin: 20px auto;
+        background: #ebebef;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        display: flow-root;
+        min-height: 100vh;
+        border: #eeeeee solid 10px;
+    }
+}
+
+
+/* Header */
+header {
+    background: #0f3460;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Menu */
+nav {
+    background: #0f3460;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+
+}
+
+
+
+nav a:hover {
+    color: #00adb5;
+}
+
+/* Sección principal */
+section {
+    width: calc(100% - 340px);
+    float: left;
+    padding: 40px 30px 40px 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    min-height: 700px;
+    font-size: 18px;
+
+
+
+}
+
+/* Artículos */
+article h2 {
+    margin-bottom: 10px;
+}
+
+article p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Barra lateral */
+aside {
+    width: 15%;
+    float: right;
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-size: 0.9em;
+}
+
+/* Footer */
+footer {
+    clear: both;
+    background: #0f3460;
+    color: white;
+    text-align: center;
+    padding: 18px 10px;
+    border-radius: 0 0 10px 10px;
+    margin-top: 30px;
+    flex-shrink: 0;
+
+}
+
+
+img {
+    /* formato de imagenes*/
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+
+    border: 5px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto */
+img:hover {
+    transform: scale(1.09);
+}
